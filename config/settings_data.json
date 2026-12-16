@@ -132,7 +132,6 @@
           "fashion_label": "Fashion",
           "auto_label": "Auto parts",
           "store_links_new_tab": false,
-          "fashion_custom_js": "window.GloboEmbedFilterConfig.collection.excludeTags = ['Auto parts'];\nwindow.searchExcludedTags = ['Auto parts'];",
           "auto_custom_js": "window.GloboEmbedFilterConfig.collection.tags = ['Auto parts'];\nwindow.searchTags = ['Auto parts'];",
           "show_view_mode": false,
           "device_label": "View",

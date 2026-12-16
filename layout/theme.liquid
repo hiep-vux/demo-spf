@@ -430,7 +430,10 @@
     {% if request.page_type == 'search' %}
     <script id="gspfResultsTitleTemplate" type="template/html">{% raw %}Search: {{ paginate.total }} {% if paginate.total > 1 %}results{% else %}result{% endif %} found for "{% endraw %}{{ search.terms }}{% raw %}" — {% endraw %}{{ shop.name }}{% raw %}{% endraw %}</script>
     {% endif %}   
-    <script>window.autocompleteFormSelector = ".demo-store-header__search>form.demo-store-header__search-button";</script>
+    <script>
+    window.autocompleteFormSelector = ".demo-store-header__search>form.demo-store-header__search-button";
+    window.GloboEmbedFilterConfig.collection.excludeTags = ['hiep_hidden'];
+    </script>
  
     </body>
     <footer>

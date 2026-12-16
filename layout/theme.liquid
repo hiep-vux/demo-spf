@@ -425,7 +425,6 @@
     </div>
 
     {%- capture YMMTemplate -%}{% render 'globo.filter.form' %}{%- endcapture -%}{%- unless YMMTemplate contains 'Liquid error' -%}<script id="gspfForm" type="template/html">{{- YMMTemplate | replace: "script>", "scripttag>" -}}</script>{%- endunless -%}
-    {%- capture productTemplate -%}{% render 'globo.filter.product', themeTranslation: shop.metafields.globoFilter.themeTranslation.value[request.locale.iso_code] %}{%- endcapture -%}{%- unless productTemplate contains 'Liquid error' -%}<script id="gspfProduct" type="template/html">{{- productTemplate | replace: "script>", "scripttag>" -}}</script>{%- endunless -%}
     
     {% if request.page_type == 'search' %}
     <script id="gspfResultsTitleTemplate" type="template/html">{% raw %}Search: {{ paginate.total }} {% if paginate.total > 1 %}results{% else %}result{% endif %} found for "{% endraw %}{{ search.terms }}{% raw %}" — {% endraw %}{{ shop.name }}{% raw %}{% endraw %}</script>
